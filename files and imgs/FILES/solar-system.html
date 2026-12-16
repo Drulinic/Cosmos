@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solar System — COSMOS</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;700;800&amp;family=Cantarell:wght@400;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-white text-slate-900 font-body antialiased selection:bg-indigo-600 selection:text-white">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Header -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-6">
+        <a href="../../index.html" class="flex items-center gap-2.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 rounded">
+          <span class="inline-block w-5 h-5 rounded-full bg-indigo-600" aria-hidden="true"></span>
+          <span class="font-headline font-extrabold text-sm tracking-widest uppercase text-slate-900">COSMOS</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-8">
+          <a href="../../index.html" class="font-label text-sm text-slate-600 hover:text-indigo-600 transition-colors">Home</a>
+          <a href="about.html" class="font-label text-sm text-slate-600 hover:text-indigo-600 transition-colors">About</a>
+          <a href="solar-system.html" aria-current="page" class="font-label text-sm font-semibold text-indigo-600">Solar System</a>
+          <a href="contact.html" class="font-label text-sm text-slate-600 hover:text-indigo-600 transition-colors">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-md text-slate-700 hover:bg-slate-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-600">
+            <span class="material-symbols-outlined text-2xl" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-menu" aria-label="Mobile navigation" class="hidden md:hidden border-t border-slate-200 bg-white px-4 sm:px-6 py-4">
+        <div class="flex flex-col gap-3">
+          <a href="../../index.html" class="py-1.5 font-label text-sm font-semibold text-slate-700 hover:text-indigo-600">Home</a>
+          <a href="about.html" class="py-1.5 font-label text-sm font-semibold text-slate-700 hover:text-indigo-600">About</a>
+          <a href="solar-system.html" aria-current="page" class="py-1.5 font-label text-sm font-semibold text-indigo-600">Solar System</a>
+          <a href="contact.html" class="py-1.5 font-label text-sm font-semibold text-slate-700 hover:text-indigo-600">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Page Header -->
+      <section class="bg-[#0B1120] border-b border-slate-800 py-10 md:py-14">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-2">
+          <h1 class="font-display text-3xl sm:text-4xl font-bold text-white">Solar System</h1>
+        </div>
+      </section>
+
+      <!-- Interactive Map & Legend -->
+      <section class="bg-white py-14 md:py-16 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+            <!-- Map Container -->
+            <figure class="lg:col-span-8 rounded-xl overflow-hidden bg-[#0B1120] border border-slate-800 shadow-lg">
+              <div class="relative w-full aspect-video">
+                <img id="solar-map-img" src="https://lh3.googleusercontent.com/aida/ALJJyrCeB6c7pYVKehmjlA6fWvqwbvbtOLNs7skXYfVhh82veFJgu98VjRS5ojipwIEOZSwR3GBKL92Z28_0u2-NcRwgEhO0p3I1Bu89EBvvMB_vXuJl2pudbz-gmBodWl01GIL8FkklNCiYvGQMPlQ1bQAqSh23dLpGZ5ewCMxtMM_hekyeHG6tWkc5utdrK5WTAYAWvSc_RJ3E-SLu34exvdKUP21p2KDU5pXxa_mkmh4fSXtrBPVy3Uchb-I" alt="Interactive Solar System map showing the Sun, Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune from left to right" usemap="#solar-system-map" class="w-full h-full object-cover select-none block">
+
+                <!-- Semantic HTML5 Image Map linking to each planet page -->
+                <map name="solar-system-map" id="solar-system-map">
+                  <area shape="circle" coords="122,360,72" href="sun.html" alt="The Sun">
+                  <area shape="circle" coords="259,360,28" href="mercury.html" alt="Mercury">
+                  <area shape="circle" coords="358,360,38" href="venus.html" alt="Venus">
+                  <area shape="circle" coords="471,360,44" href="earth.html" alt="Earth">
+                  <area shape="circle" coords="589,360,36" href="mars.html" alt="Mars">
+                  <area shape="circle" coords="722,360,68" href="jupiter.html" alt="Jupiter">
+                  <area shape="circle" coords="901,360,74" href="saturn.html" alt="Saturn">
+                  <area shape="circle" coords="1050,360,48" href="uranus.html" alt="Uranus">
+                  <area shape="circle" coords="1175,360,46" href="neptune.html" alt="Neptune">
+                </map>
+
+                <!-- Responsive Numbered Hotspot Links -->
+                <a href="sun.html" aria-label="1. Open The Sun page" class="planet-hotspot absolute -translate-x-1/2 -translate-y-1/2 group focus-visible:outline-none" style="left: 9.5%; top: 50%;">
+                  <span class="planet-hotspot-badge w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-slate-900/85 border border-indigo-400 text-white font-mono text-xs font-bold flex items-center justify-center transition-transform group-hover:scale-110">1</span>
+                </a>
+                <a href="mercury.html" aria-label="2. Open Mercury page" class="planet-hotspot absolute -translate-x-1/2 -translate-y-1/2 group focus-visible:outline-none" style="left: 20.2%; top: 50%;">
+                  <span class="planet-hotspot-badge w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-slate-900/85 border border-indigo-400 text-white font-mono text-xs font-bold flex items-center justify-center transition-transform group-hover:scale-110">2</span>
+                </a>
+                <a href="venus.html" aria-label="3. Open Venus page" class="planet-hotspot absolute -translate-x-1/2 -translate-y-1/2 group focus-visible:outline-none" style="left: 28.0%; top: 50%;">
+                  <span class="planet-hotspot-badge w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-slate-900/85 border border-indigo-400 text-white font-mono text-xs font-bold flex items-center justify-center transition-transform group-hover:scale-110">3</span>
+                </a>
+                <a href="earth.html" aria-label="4. Open Earth page" class="planet-hotspot absolute -translate-x-1/2 -translate-y-1/2 group focus-visible:outline-none" style="left: 36.8%; top: 50%;">
+                  <span class="planet-hotspot-badge w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-slate-900/85 border border-indigo-400 text-white font-mono text-xs font-bold flex items-center justify-center transition-transform group-hover:scale-110">4</span>
+                </a>
+                <a href="mars.html" aria-label="5. Open Mars page" class="planet-hotspot absolute -translate-x-1/2 -translate-y-1/2 group focus-visible:outline-none" style="left: 46.0%; top: 50%;">
+                  <span class="planet-hotspot-badge w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-slate-900/85 border border-indigo-400 text-white font-mono text-xs font-bold flex items-center justify-center transition-transform group-hover:scale-110">5</span>
+                </a>
+                <a href="jupiter.html" aria-label="6. Open Jupiter page" class="planet-hotspot absolute -translate-x-1/2 -translate-y-1/2 group focus-visible:outline-none" style="left: 56.4%; top: 50%;">
+                  <span class="planet-hotspot-badge w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-slate-900/85 border border-indigo-400 text-white font-mono text-xs font-bold flex items-center justify-center transition-transform group-hover:scale-110">6</span>
+                </a>
+                <a href="saturn.html" aria-label="7. Open Saturn page" class="planet-hotspot absolute -translate-x-1/2 -translate-y-1/2 group focus-visible:outline-none" style="left: 70.4%; top: 50%;">
+                  <span class="planet-hotspot-badge w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-slate-900/85 border border-indigo-400 text-white font-mono text-xs font-bold flex items-center justify-center transition-transform group-hover:scale-110">7</span>
+                </a>
+                <a href="uranus.html" aria-label="8. Open Uranus page" class="planet-hotspot absolute -translate-x-1/2 -translate-y-1/2 group focus-visible:outline-none" style="left: 82.0%; top: 50%;">
+                  <span class="planet-hotspot-badge w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-slate-900/85 border border-indigo-400 text-white font-mono text-xs font-bold flex items-center justify-center transition-transform group-hover:scale-110">8</span>
+                </a>
+                <a href="neptune.html" aria-label="9. Open Neptune page" class="planet-hotspot absolute -translate-x-1/2 -translate-y-1/2 group focus-visible:outline-none" style="left: 91.8%; top: 50%;">
+                  <span class="planet-hotspot-badge w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-slate-900/85 border border-indigo-400 text-white font-mono text-xs font-bold flex items-center justify-center transition-transform group-hover:scale-110">9</span>
+                </a>
+              </div>
+
+              <figcaption class="px-4 py-3 bg-[#0B1120] border-t border-slate-800 font-mono text-xs text-slate-400">
+                Click the planet to interact.
+              </figcaption>
+            </figure>
+
+            <!-- Map Legend Card -->
+            <aside class="lg:col-span-4 rounded-xl bg-slate-50 border border-slate-200 p-5 shadow-sm">
+              <h2 class="font-title text-base font-bold text-slate-900 mb-3">Map Legend</h2>
+              <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-1.5" aria-label="Solar System Map Legend">
+                <li>
+                  <a href="sun.html" class="legend-item w-full flex items-center justify-between gap-3 px-2.5 py-2 rounded-lg border border-transparent hover:bg-white hover:border-slate-200 transition-colors">
+                    <span class="flex items-center gap-3">
+                      <span class="legend-number w-6 h-6 rounded-full bg-indigo-100 text-indigo-700 font-mono text-xs font-bold flex items-center justify-center shrink-0">1</span>
+                      <span class="text-sm font-semibold text-slate-900">Sun</span>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a href="mercury.html" class="legend-item w-full flex items-center justify-between gap-3 px-2.5 py-2 rounded-lg border border-transparent hover:bg-white hover:border-slate-200 transition-colors">
+                    <span class="flex items-center gap-3">
+                      <span class="legend-number w-6 h-6 rounded-full bg-indigo-100 text-indigo-700 font-mono text-xs font-bold flex items-center justify-center shrink-0">2</span>
+                      <span class="text-sm font-semibold text-slate-900">Mercury</span>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a href="venus.html" class="legend-item w-full flex items-center justify-between gap-3 px-2.5 py-2 rounded-lg border border-transparent hover:bg-white hover:border-slate-200 transition-colors">
+                    <span class="flex items-center gap-3">
+                      <span class="legend-number w-6 h-6 rounded-full bg-indigo-100 text-indigo-700 font-mono text-xs font-bold flex items-center justify-center shrink-0">3</span>
+                      <span class="text-sm font-semibold text-slate-900">Venus</span>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a href="earth.html" class="legend-item w-full flex items-center justify-between gap-3 px-2.5 py-2 rounded-lg border border-transparent hover:bg-white hover:border-slate-200 transition-colors">
+                    <span class="flex items-center gap-3">
+                      <span class="legend-number w-6 h-6 rounded-full bg-indigo-100 text-indigo-700 font-mono text-xs font-bold flex items-center justify-center shrink-0">4</span>
+                      <span class="text-sm font-semibold text-slate-900">Earth</span>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a href="mars.html" class="legend-item w-full flex items-center justify-between gap-3 px-2.5 py-2 rounded-lg border border-transparent hover:bg-white hover:border-slate-200 transition-colors">
+                    <span class="flex items-center gap-3">
+                      <span class="legend-number w-6 h-6 rounded-full bg-indigo-100 text-indigo-700 font-mono text-xs font-bold flex items-center justify-center shrink-0">5</span>
+                      <span class="text-sm font-semibold text-slate-900">Mars</span>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a href="jupiter.html" class="legend-item w-full flex items-center justify-between gap-3 px-2.5 py-2 rounded-lg border border-transparent hover:bg-white hover:border-slate-200 transition-colors">
+                    <span class="flex items-center gap-3">
+                      <span class="legend-number w-6 h-6 rounded-full bg-indigo-100 text-indigo-700 font-mono text-xs font-bold flex items-center justify-center shrink-0">6</span>
+                      <span class="text-sm font-semibold text-slate-900">Jupiter</span>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a href="saturn.html" class="legend-item w-full flex items-center justify-between gap-3 px-2.5 py-2 rounded-lg border border-transparent hover:bg-white hover:border-slate-200 transition-colors">
+                    <span class="flex items-center gap-3">
+                      <span class="legend-number w-6 h-6 rounded-full bg-indigo-100 text-indigo-700 font-mono text-xs font-bold flex items-center justify-center shrink-0">7</span>
+                      <span class="text-sm font-semibold text-slate-900">Saturn</span>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a href="uranus.html" class="legend-item w-full flex items-center justify-between gap-3 px-2.5 py-2 rounded-lg border border-transparent hover:bg-white hover:border-slate-200 transition-colors">
+                    <span class="flex items-center gap-3">
+                      <span class="legend-number w-6 h-6 rounded-full bg-indigo-100 text-indigo-700 font-mono text-xs font-bold flex items-center justify-center shrink-0">8</span>
+                      <span class="text-sm font-semibold text-slate-900">Uranus</span>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a href="neptune.html" class="legend-item w-full flex items-center justify-between gap-3 px-2.5 py-2 rounded-lg border border-transparent hover:bg-white hover:border-slate-200 transition-colors">
+                    <span class="flex items-center gap-3">
+                      <span class="legend-number w-6 h-6 rounded-full bg-indigo-100 text-indigo-700 font-mono text-xs font-bold flex items-center justify-center shrink-0">9</span>
+                      <span class="text-sm font-semibold text-slate-900">Neptune</span>
+                    </span>
+                  </a>
+                </li>
+              </ul>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-[#0B1120] text-slate-300 pt-14 pb-8 border-t border-slate-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-slate-800">
+          <div class="md:col-span-5 flex flex-col gap-3">
+            <a href="../../index.html" class="flex items-center gap-2.5 w-fit">
+              <span class="inline-block w-5 h-5 rounded-full bg-indigo-500" aria-hidden="true"></span>
+              <span class="font-headline font-extrabold text-sm tracking-widest uppercase text-white">COSMOS</span>
+            </a>
+            <p class="font-body text-sm text-slate-400 max-w-xs">
+              Your friendly guide to space and astronomy.
+            </p>
+          </div>
+
+          <div class="md:col-span-7 grid grid-cols-1 gap-8">
+            <div class="flex flex-col gap-2.5">
+              <h3 class="font-label text-xs font-bold uppercase tracking-wider text-white">Pages</h3>
+              <ul class="flex flex-col gap-2 text-sm text-slate-400">
+                <li><a href="../../index.html" class="hover:text-white transition-colors">Home</a></li>
+                <li><a href="about.html" class="hover:text-white transition-colors">About</a></li>
+                <li><a href="solar-system.html" class="hover:text-white transition-colors">Solar System</a></li>
+                <li><a href="contact.html" class="hover:text-white transition-colors">Contact</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+          <p>&copy; 2026 Cosmos. All rights reserved.</p>
+          <p class="flex items-center gap-3">
+            <a href="contact.html" class="hover:text-slate-300 transition-colors">Privacy</a>
+            <span aria-hidden="true">&middot;</span>
+            <a href="contact.html" class="hover:text-slate-300 transition-colors">Terms</a>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

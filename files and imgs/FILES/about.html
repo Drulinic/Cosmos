@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Cosmos — Space &amp; Astronomy</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;700;800&amp;family=Cantarell:wght@400;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-white text-slate-900 font-body antialiased selection:bg-indigo-600 selection:text-white">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Header -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-6">
+        <a href="../../index.html" class="flex items-center gap-2.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 rounded">
+          <span class="inline-block w-5 h-5 rounded-full bg-indigo-600" aria-hidden="true"></span>
+          <span class="font-headline font-extrabold text-sm tracking-widest uppercase text-slate-900">COSMOS</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-8">
+          <a href="../../index.html" class="font-label text-sm text-slate-600 hover:text-indigo-600 transition-colors">Home</a>
+          <a href="about.html" aria-current="page" class="font-label text-sm font-semibold text-indigo-600">About</a>
+          <a href="solar-system.html" class="font-label text-sm text-slate-600 hover:text-indigo-600 transition-colors">Solar System</a>
+          <a href="contact.html" class="font-label text-sm text-slate-600 hover:text-indigo-600 transition-colors">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-md text-slate-700 hover:bg-slate-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-600">
+            <span class="material-symbols-outlined text-2xl" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-menu" aria-label="Mobile navigation" class="hidden md:hidden border-t border-slate-200 bg-white px-4 sm:px-6 py-4">
+        <div class="flex flex-col gap-3">
+          <a href="../../index.html" class="py-1.5 font-label text-sm font-semibold text-slate-700 hover:text-indigo-600">Home</a>
+          <a href="about.html" aria-current="page" class="py-1.5 font-label text-sm font-semibold text-indigo-600">About</a>
+          <a href="solar-system.html" class="py-1.5 font-label text-sm font-semibold text-slate-700 hover:text-indigo-600">Solar System</a>
+          <a href="contact.html" class="py-1.5 font-label text-sm font-semibold text-slate-700 hover:text-indigo-600">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Page Header -->
+      <section class="bg-[#0B1120] border-b border-slate-800 py-10 md:py-14">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-2">
+          <h1 class="font-display text-3xl sm:text-4xl font-bold text-white">About Cosmos</h1>
+          <p class="font-body text-base text-slate-300 max-w-2xl">
+            A beginner-friendly guide to space and astronomy, written in plain language.
+          </p>
+        </div>
+      </section>
+
+      <!-- Our Story Section -->
+      <section class="bg-white py-14 md:py-20 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-8">
+          <h2 class="font-headline text-2xl sm:text-3xl font-bold text-slate-900">Our story</h2>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+            <div class="lg:col-span-5">
+              <figure class="rounded-xl overflow-hidden border border-slate-200 bg-slate-100 aspect-[580/390]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCyAyUMychNUuN7g7cLfT8liVKfzqXueni0a977pwA5rmLDSorgVEeBkaJsk_bORgALmXPmb3Y1UnHZE4iATUa9HXiDTokslP-flASCp5mqUl6MGrAzvTNyz6eaLY-Sq3vE1_KQQ6azaqZBx9p8PfSr5GZEzyobOcsgg0c7s2HXnAqb-L_8JTO2mEa6Z2KoPPNUwVnsySLbhe5Z5Sd1r10j2_lYbdrNZ5hmiOL4DcXEPpwoOvcI0L9shCVv" alt="Deep space telescope observatory orbiting above a planet horizon" class="w-full h-full object-cover">
+              </figure>
+            </div>
+
+            <div class="lg:col-span-7 flex flex-col gap-6">
+              <div class="flex flex-col gap-4 font-body text-base text-slate-600 leading-relaxed">
+                <p>
+                  Cosmos explains planets, stars, galaxies and space missions in plain language, with maps and daily sky updates to help you look up with confidence.
+                </p>
+                <p>
+                  Every guide is written for beginners first, with simple diagrams and links to go deeper when you are ready.
+                </p>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <article class="rounded-lg bg-slate-50 border border-slate-200 p-4 flex flex-col gap-2.5">
+                  <span class="w-8 h-8 rounded-full bg-indigo-100 text-indigo-600 inline-flex items-center justify-center" aria-hidden="true">
+                    <span class="material-symbols-outlined text-lg">explore</span>
+                  </span>
+                  <h3 class="font-title text-sm font-bold text-slate-900">Our Mission</h3>
+                  <p class="font-body text-xs text-slate-600 leading-relaxed">
+                    Make astronomy simple, visual and accessible for everyone.
+                  </p>
+                </article>
+
+                <article class="rounded-lg bg-slate-50 border border-slate-200 p-4 flex flex-col gap-2.5">
+                  <span class="w-8 h-8 rounded-full bg-indigo-100 text-indigo-600 inline-flex items-center justify-center" aria-hidden="true">
+                    <span class="material-symbols-outlined text-lg">public</span>
+                  </span>
+                  <h3 class="font-title text-sm font-bold text-slate-900">What We Cover</h3>
+                  <p class="font-body text-xs text-slate-600 leading-relaxed">
+                    Solar system, deep space, telescopes and space missions.
+                  </p>
+                </article>
+
+                <article class="rounded-lg bg-slate-50 border border-slate-200 p-4 flex flex-col gap-2.5">
+                  <span class="w-8 h-8 rounded-full bg-indigo-100 text-indigo-600 inline-flex items-center justify-center" aria-hidden="true">
+                    <span class="material-symbols-outlined text-lg">groups</span>
+                  </span>
+                  <h3 class="font-title text-sm font-bold text-slate-900">Who It Is For</h3>
+                  <p class="font-body text-xs text-slate-600 leading-relaxed">
+                    Students, hobbyists and anyone curious about the night sky.
+                  </p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Meet the Team -->
+      <section class="bg-white py-14 md:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-8">
+          <h2 class="font-headline text-2xl sm:text-3xl font-bold text-slate-900">Meet the Team</h2>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+            <article class="rounded-xl border border-slate-200 bg-slate-50 p-6 flex flex-col items-center text-center gap-3">
+              <span class="w-16 h-16 rounded-full bg-indigo-100 text-indigo-600 flex items-center justify-center" aria-hidden="true">
+                <span class="material-symbols-outlined text-3xl">person</span>
+              </span>
+              <h3 class="font-title text-base font-bold text-slate-900">Elena Vance</h3>
+              <p class="font-body text-xs text-slate-600">Team Member</p>
+            </article>
+
+            <article class="rounded-xl border border-slate-200 bg-slate-50 p-6 flex flex-col items-center text-center gap-3">
+              <span class="w-16 h-16 rounded-full bg-indigo-100 text-indigo-600 flex items-center justify-center" aria-hidden="true">
+                <span class="material-symbols-outlined text-3xl">person</span>
+              </span>
+              <h3 class="font-title text-base font-bold text-slate-900">Marcus Chen</h3>
+              <p class="font-body text-xs text-slate-600">Team Member</p>
+            </article>
+
+            <article class="rounded-xl border border-slate-200 bg-slate-50 p-6 flex flex-col items-center text-center gap-3">
+              <span class="w-16 h-16 rounded-full bg-indigo-100 text-indigo-600 flex items-center justify-center" aria-hidden="true">
+                <span class="material-symbols-outlined text-3xl">person</span>
+              </span>
+              <h3 class="font-title text-base font-bold text-slate-900">Sofia Patel</h3>
+              <p class="font-body text-xs text-slate-600">Team Member</p>
+            </article>
+
+            <article class="rounded-xl border border-slate-200 bg-slate-50 p-6 flex flex-col items-center text-center gap-3">
+              <span class="w-16 h-16 rounded-full bg-indigo-100 text-indigo-600 flex items-center justify-center" aria-hidden="true">
+                <span class="material-symbols-outlined text-3xl">person</span>
+              </span>
+              <h3 class="font-title text-base font-bold text-slate-900">David Morales</h3>
+              <p class="font-body text-xs text-slate-600">Team Member</p>
+            </article>
+
+            <article class="rounded-xl border border-slate-200 bg-slate-50 p-6 flex flex-col items-center text-center gap-3">
+              <span class="w-16 h-16 rounded-full bg-indigo-100 text-indigo-600 flex items-center justify-center" aria-hidden="true">
+                <span class="material-symbols-outlined text-3xl">person_add</span>
+              </span>
+              <h3 class="font-title text-base font-bold text-slate-900">Team Member</h3>
+              <p class="font-body text-xs text-slate-600">Team Member</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-[#0B1120] text-slate-300 pt-14 pb-8 border-t border-slate-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-slate-800">
+          <div class="md:col-span-5 flex flex-col gap-3">
+            <a href="../../index.html" class="flex items-center gap-2.5 w-fit">
+              <span class="inline-block w-5 h-5 rounded-full bg-indigo-500" aria-hidden="true"></span>
+              <span class="font-headline font-extrabold text-sm tracking-widest uppercase text-white">COSMOS</span>
+            </a>
+            <p class="font-body text-sm text-slate-400 max-w-xs">
+              Your friendly guide to space and astronomy.
+            </p>
+          </div>
+
+          <div class="md:col-span-7 grid grid-cols-1 gap-8">
+            <div class="flex flex-col gap-2.5">
+              <h3 class="font-label text-xs font-bold uppercase tracking-wider text-white">Pages</h3>
+              <ul class="flex flex-col gap-2 text-sm text-slate-400">
+                <li><a href="../../index.html" class="hover:text-white transition-colors">Home</a></li>
+                <li><a href="about.html" class="hover:text-white transition-colors">About</a></li>
+                <li><a href="solar-system.html" class="hover:text-white transition-colors">Solar System</a></li>
+                <li><a href="contact.html" class="hover:text-white transition-colors">Contact</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+          <p>&copy; 2026 Cosmos. All rights reserved.</p>
+          <p class="flex items-center gap-3">
+            <a href="contact.html" class="hover:text-slate-300 transition-colors">Privacy</a>
+            <span aria-hidden="true">&middot;</span>
+            <a href="contact.html" class="hover:text-slate-300 transition-colors">Terms</a>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

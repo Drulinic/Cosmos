@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neptune — Solar System — COSMOS</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;700;800&amp;family=Cantarell:wght@400;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-white text-slate-900 font-body antialiased selection:bg-indigo-600 selection:text-white">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Header -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-6">
+        <a href="../../index.html" class="flex items-center gap-2.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 rounded">
+          <span class="inline-block w-5 h-5 rounded-full bg-indigo-600" aria-hidden="true"></span>
+          <span class="font-headline font-extrabold text-sm tracking-widest uppercase text-slate-900">COSMOS</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-8">
+          <a href="../../index.html" class="font-label text-sm text-slate-600 hover:text-indigo-600 transition-colors">Home</a>
+          <a href="about.html" class="font-label text-sm text-slate-600 hover:text-indigo-600 transition-colors">About</a>
+          <a href="solar-system.html" aria-current="page" class="font-label text-sm font-semibold text-indigo-600">Solar System</a>
+          <a href="contact.html" class="font-label text-sm text-slate-600 hover:text-indigo-600 transition-colors">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-md text-slate-700 hover:bg-slate-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-600">
+            <span class="material-symbols-outlined text-2xl" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-menu" aria-label="Mobile navigation" class="hidden md:hidden border-t border-slate-200 bg-white px-4 sm:px-6 py-4">
+        <div class="flex flex-col gap-3">
+          <a href="../../index.html" class="py-1.5 font-label text-sm font-semibold text-slate-700 hover:text-indigo-600">Home</a>
+          <a href="about.html" class="py-1.5 font-label text-sm font-semibold text-slate-700 hover:text-indigo-600">About</a>
+          <a href="solar-system.html" aria-current="page" class="py-1.5 font-label text-sm font-semibold text-indigo-600">Solar System</a>
+          <a href="contact.html" class="py-1.5 font-label text-sm font-semibold text-slate-700 hover:text-indigo-600">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Page Header -->
+      <section class="bg-[#0B1120] border-b border-slate-800 py-10 md:py-14">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-2">
+          <nav aria-label="Breadcrumb" class="font-mono text-xs text-slate-400">
+            <a href="../../index.html" class="text-indigo-300 hover:text-white">Home</a>
+            <span class="mx-1.5" aria-hidden="true">&rsaquo;</span>
+            <a href="solar-system.html" class="hover:text-indigo-600">Solar System</a>
+            <span class="mx-1.5" aria-hidden="true">&rsaquo;</span>
+            <span class="text-white">Neptune</span>
+          </nav>
+          <h1 class="font-display text-3xl sm:text-4xl font-bold text-white">Neptune</h1>
+          <p class="font-body text-base text-slate-300 max-w-2xl">The outermost major planet, swept by supersonic winds.</p>
+        </div>
+      </section>
+
+      <!-- Main Planet Content + Sidebar -->
+      <section class="bg-white py-12 md:py-16 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+
+            <!-- Left Article -->
+            <article class="lg:col-span-8 flex flex-col gap-8">
+              <figure class="rounded-xl overflow-hidden border border-slate-800 bg-[#0B1120] relative aspect-[890/420] flex items-center justify-center">
+                <div class="absolute inset-0 bg-gradient-to-br from-blue-500/30 via-indigo-800/30 to-slate-900" aria-hidden="true"></div>
+                <div class="relative flex flex-col items-center gap-4 text-center px-6">
+                  <span class="w-24 h-24 sm:w-32 sm:h-32 rounded-full bg-blue-400 shadow-2xl ring-4 ring-white/10" aria-hidden="true"></span>
+                  <span class="font-mono text-xs tracking-widest uppercase text-slate-300">Ice giant &middot; 30.1 AU from Sun</span>
+                </div>
+              </figure>
+
+              <div class="flex flex-col gap-2">
+                <h2 class="font-headline text-xl font-bold text-slate-900">Overview</h2>
+                <p class="font-body text-base text-slate-600 leading-relaxed">Orbiting thirty times farther from the Sun than Earth, Neptune was the first planet located through mathematical prediction before it was ever seen through a telescope in 1846.</p>
+              </div>
+
+              <div class="flex flex-col gap-2">
+                <h2 class="font-headline text-xl font-bold text-slate-900">Atmosphere and winds</h2>
+                <p class="font-body text-base text-slate-600 leading-relaxed">Neptune is a dynamic, deep-blue ice giant driven by internal heat, generating the fastest sustained winds in the Solar System—reaching over 2,000 kilometers per hour.</p>
+              </div>
+
+              <div class="flex flex-col gap-2">
+                <h2 class="font-headline text-xl font-bold text-slate-900">Moons and exploration</h2>
+                <p class="font-body text-base text-slate-600 leading-relaxed">Voyager 2 is the only spacecraft to have visited Neptune, flying past in 1989 and revealing nitrogen geysers on its largest moon, Triton, which orbits in the opposite direction of Neptune's spin.</p>
+              </div>
+            </article>
+
+            <!-- Right Aside: At a glance -->
+            <aside class="lg:col-span-4 rounded-xl bg-slate-50 border border-slate-200 p-6 flex flex-col gap-5 shadow-sm">
+              <h2 class="font-title text-base font-bold text-slate-900">Neptune at a glance</h2>
+
+              <dl class="flex flex-col gap-3 text-sm">
+                <div class="flex items-center justify-between gap-4 border-b border-slate-200 pb-2.5">
+                  <dt class="text-slate-500">Type</dt>
+                  <dd class="font-semibold text-slate-900">Ice giant</dd>
+                </div>
+                <div class="flex items-center justify-between gap-4 border-b border-slate-200 pb-2.5">
+                  <dt class="text-slate-500">Distance from Sun</dt>
+                  <dd class="font-mono font-semibold text-slate-900">30.1 AU</dd>
+                </div>
+                <div class="flex items-center justify-between gap-4 border-b border-slate-200 pb-2.5">
+                  <dt class="text-slate-500">Moons</dt>
+                  <dd class="font-mono font-semibold text-slate-900">16</dd>
+                </div>
+                <div class="flex items-center justify-between gap-4 border-b border-slate-200 pb-2.5">
+                  <dt class="text-slate-500">Day length</dt>
+                  <dd class="font-mono font-semibold text-slate-900">16.1 hours</dd>
+                </div>
+                <div class="flex items-center justify-between gap-4">
+                  <dt class="text-slate-500">Year length</dt>
+                  <dd class="font-mono font-semibold text-slate-900">164.8 years</dd>
+                </div>
+              </dl>
+
+              <a href="solar-system.html" class="mt-2 inline-flex items-center justify-center px-4 py-2.5 rounded-md bg-indigo-600 hover:bg-indigo-700 text-white font-label text-sm font-semibold transition-colors">
+                Back to Solar System Map
+              </a>
+            </aside>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Bottom Planet Pagination -->
+      <nav aria-label="Planet pagination" class="bg-slate-50 py-6">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
+          <a href="uranus.html" class="inline-flex items-center gap-2 font-label text-sm font-semibold text-slate-700 hover:text-indigo-600 transition-colors"><span aria-hidden="true">&larr;</span><span>Uranus</span></a>
+          <span></span>
+        </div>
+      </nav>
+
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-[#0B1120] text-slate-300 pt-14 pb-8 border-t border-slate-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-slate-800">
+          <div class="md:col-span-5 flex flex-col gap-3">
+            <a href="../../index.html" class="flex items-center gap-2.5 w-fit">
+              <span class="inline-block w-5 h-5 rounded-full bg-indigo-500" aria-hidden="true"></span>
+              <span class="font-headline font-extrabold text-sm tracking-widest uppercase text-white">COSMOS</span>
+            </a>
+            <p class="font-body text-sm text-slate-400 max-w-xs">
+              Your friendly guide to space and astronomy.
+            </p>
+          </div>
+
+          <div class="md:col-span-7 grid grid-cols-1 gap-8">
+            <div class="flex flex-col gap-2.5">
+              <h3 class="font-label text-xs font-bold uppercase tracking-wider text-white">Pages</h3>
+              <ul class="flex flex-col gap-2 text-sm text-slate-400">
+                <li><a href="../../index.html" class="hover:text-white transition-colors">Home</a></li>
+                <li><a href="about.html" class="hover:text-white transition-colors">About</a></li>
+                <li><a href="solar-system.html" class="hover:text-white transition-colors">Solar System</a></li>
+                <li><a href="contact.html" class="hover:text-white transition-colors">Contact</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+          <p>&copy; 2026 Cosmos. All rights reserved.</p>
+          <p class="flex items-center gap-3">
+            <a href="contact.html" class="hover:text-slate-300 transition-colors">Privacy</a>
+            <span aria-hidden="true">&middot;</span>
+            <a href="contact.html" class="hover:text-slate-300 transition-colors">Terms</a>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
